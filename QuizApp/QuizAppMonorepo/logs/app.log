@@ -1,0 +1,77 @@
+2025-08-08T18:44:27.905+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] c.w.a.quizappmonorepo.QuizApplication    : Starting QuizApplication using Java 21.0.7 with PID 1768 (D:\sts\sts-4.31.0.RELEASE\QuizAppMonorepo\target\classes started by sss in D:\sts\sts-4.31.0.RELEASE\QuizAppMonorepo)
+2025-08-08T18:44:27.908+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] c.w.a.quizappmonorepo.QuizApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-08T18:44:27.971+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-08T18:44:27.971+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-08T18:44:28.965+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-08T18:44:29.033+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 58 ms. Found 2 JPA repository interfaces.
+2025-08-08T18:44:29.519+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-08T18:44:29.539+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-08T18:44:29.539+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-08T18:44:29.603+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-08T18:44:29.603+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1630 ms
+2025-08-08T18:44:29.785+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-08T18:44:29.848+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-08T18:44:29.887+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-08T18:44:30.241+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-08T18:44:30.272+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-08T18:44:30.678+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a64a7cf
+2025-08-08T18:44:30.680+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-08T18:44:30.757+05:30  WARN 1768 --- [Quiz-App-Monorepo] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-08T18:44:30.776+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-08T18:44:31.793+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-08T18:44:32.253+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-08T18:44:32.551+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-08T18:44:32.699+05:30  WARN 1768 --- [Quiz-App-Monorepo] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-08T18:44:33.144+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-08T18:44:33.185+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-08T18:44:33.194+05:30  INFO 1768 --- [Quiz-App-Monorepo] [restartedMain] c.w.a.quizappmonorepo.QuizApplication    : Started QuizApplication in 5.88 seconds (process running for 6.625)
+2025-08-08T18:44:39.473+05:30  INFO 1768 --- [Quiz-App-Monorepo] [RMI TCP Connection(2)-127.0.0.1] inMXBeanRegistrar$SpringApplicationAdmin : Application shutdown requested.
+2025-08-08T18:44:39.476+05:30  INFO 1768 --- [Quiz-App-Monorepo] [RMI TCP Connection(2)-127.0.0.1] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-08-08T18:44:39.483+05:30  INFO 1768 --- [Quiz-App-Monorepo] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-08-08T18:44:39.487+05:30  INFO 1768 --- [Quiz-App-Monorepo] [RMI TCP Connection(2)-127.0.0.1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-08-08T18:44:39.490+05:30  INFO 1768 --- [Quiz-App-Monorepo] [RMI TCP Connection(2)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-08-08T18:44:39.497+05:30  INFO 1768 --- [Quiz-App-Monorepo] [RMI TCP Connection(2)-127.0.0.1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2025-08-08T19:11:40.299+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] c.w.a.quizappmonorepo.QuizApplication    : Starting QuizApplication using Java 21.0.7 with PID 22680 (D:\sts\sts-4.31.0.RELEASE\QuizAppMonorepo\target\classes started by sss in D:\sts\sts-4.31.0.RELEASE\QuizAppMonorepo)
+2025-08-08T19:11:40.301+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] c.w.a.quizappmonorepo.QuizApplication    : No active profile set, falling back to 1 default profile: "default"
+2025-08-08T19:11:40.364+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-08-08T19:11:40.365+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-08-08T19:11:41.300+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-08-08T19:11:41.365+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 2 JPA repository interfaces.
+2025-08-08T19:11:42.007+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-08-08T19:11:42.028+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-08-08T19:11:42.028+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.43]
+2025-08-08T19:11:42.087+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-08-08T19:11:42.088+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1722 ms
+2025-08-08T19:11:42.262+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-08-08T19:11:42.317+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.22.Final
+2025-08-08T19:11:42.349+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-08-08T19:11:42.615+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-08-08T19:11:42.646+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-08-08T19:11:43.023+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@57ab970a
+2025-08-08T19:11:43.025+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-08-08T19:11:43.085+05:30  WARN 22680 --- [Quiz-App-Monorepo] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-08-08T19:11:43.103+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-08-08T19:11:44.035+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-08-08T19:11:44.192+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-08-08T19:11:44.489+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2025-08-08T19:11:44.657+05:30  WARN 22680 --- [Quiz-App-Monorepo] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-08-08T19:11:45.089+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2025-08-08T19:11:45.136+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-08-08T19:11:45.146+05:30  INFO 22680 --- [Quiz-App-Monorepo] [restartedMain] c.w.a.quizappmonorepo.QuizApplication    : Started QuizApplication in 5.356 seconds (process running for 6.222)
+2025-08-08T19:13:03.258+05:30  INFO 22680 --- [Quiz-App-Monorepo] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-08-08T19:13:03.258+05:30  INFO 22680 --- [Quiz-App-Monorepo] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-08-08T19:13:03.259+05:30  INFO 22680 --- [Quiz-App-Monorepo] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
